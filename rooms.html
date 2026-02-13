@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms & Suites - Ashutosh Inn</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Ashutosh <span>Inn</span></a>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rooms.html" class="active">Rooms</a></li>
+                    <li><a href="amenities.html">Amenities</a></li>
+                    <li><a href="booking.html" class="btn">Book Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="height: 50vh; background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('assets/hero-rooms.jpg');">
+        <div class="container hero-content">
+            <h1>Our Accommodation</h1>
+            <p>From cozy comfort to lavish luxury, find your perfect space.</p>
+        </div>
+    </section>
+
+    <section class="container" style="padding: 80px 0;">
+        
+        <!-- Standard Room -->
+        <div class="room-listing" style="display: flex; gap: 30px; margin-bottom: 60px; align-items: center; border-bottom: 1px solid #ddd; padding-bottom: 60px;">
+            <div style="flex: 1; height: 300px;">
+                <img src="assets/room-standard.jpg" alt="Standard Room" style="width: 100%; height: 100%; object-fit: cover; border-radius: 5px;" onerror="this.src='https://via.placeholder.com/600x400?text=Standard+Room'">
+            </div>
+            <div style="flex: 1;">
+                <h2>Standard Room</h2>
+                <p style="margin-bottom: 15px;">Ideal for budget-conscious travelers who refuse to compromise on quality. Cozy, clean, and equipped with all essentials.</p>
+                <ul style="margin-bottom: 20px; list-style: circle; margin-left: 20px;">
+                    <li>Queen Size Bed</li>
+                    <li>Free Wi-Fi</li>
+                    <li>Air Conditioning</li>
+                    <li>Flat Screen TV</li>
+                </ul>
+                <h3 style="color: var(--secondary-color);">₹3,000 <span style="font-size: 0.9rem; color: #666; font-weight: normal;">/ Night</span></h3>
+                <a href="booking.html?room=standard" class="btn">Book Standard</a>
+            </div>
+        </div>
+
+        <!-- Deluxe Room -->
+        <div class="room-listing" style="display: flex; gap: 30px; margin-bottom: 60px; align-items: center; border-bottom: 1px solid #ddd; padding-bottom: 60px; flex-direction: row-reverse;">
+            <div style="flex: 1; height: 300px;">
+                <img src="assets/room-deluxe.jpg" alt="Deluxe Room" style="width: 100%; height: 100%; object-fit: cover; border-radius: 5px;" onerror="this.src='https://via.placeholder.com/600x400?text=Deluxe+Room'">
+            </div>
+            <div style="flex: 1;">
+                <h2>Deluxe Room</h2>
+                <p style="margin-bottom: 15px;">Step up to extra space and amenities. Perfect for couples or small families looking for added comfort.</p>
+                <ul style="margin-bottom: 20px; list-style: circle; margin-left: 20px;">
+                    <li>King Size Bed</li>
+                    <li>City View</li>
+                    <li>Mini Bar</li>
+                    <li>Work Desk</li>
+                </ul>
+                <h3 style="color: var(--secondary-color);">₹7,000 <span style="font-size: 0.9rem; color: #666; font-weight: normal;">/ Night</span></h3>
+                <a href="booking.html?room=deluxe" class="btn">Book Deluxe</a>
+            </div>
+        </div>
+
+        <!-- Luxury Suite -->
+        <div class="room-listing" style="display: flex; gap: 30px; align-items: center;">
+            <div style="flex: 1; height: 300px;">
+                <img src="assets/room-suite.jpg" alt="Luxury Suite" style="width: 100%; height: 100%; object-fit: cover; border-radius: 5px;" onerror="this.src='https://via.placeholder.com/600x400?text=Luxury+Suite'">
+            </div>
+            <div style="flex: 1;">
+                <h2>Presidential Suite</h2>
+                <p style="margin-bottom: 15px;">The pinnacle of luxury at Ashutosh Inn. Expansive living area, panoramic views, and premium services.</p>
+                <ul style="margin-bottom: 20px; list-style: circle; margin-left: 20px;">
+                    <li>Separate Living Room</li>
+                    <li>Jacuzzi</li>
+                    <li>Personal Butler Service</li>
+                    <li>Complimentary Breakfast</li>
+                </ul>
+                <h3 style="color: var(--secondary-color);">₹15,000 <span style="font-size: 0.9rem; color: #666; font-weight: normal;">/ Night</span></h3>
+                <a href="booking.html?room=suite" class="btn">Book Suite</a>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                &copy; 2026 Ashutosh Inn. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
